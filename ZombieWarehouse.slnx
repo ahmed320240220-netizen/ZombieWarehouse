@@ -1,0 +1,12 @@
+﻿<Solution>
+  <Project Path="Unity.VisualStudio.Editor.csproj" />
+  <Project Path="Unity.Rider.Editor.csproj" />
+  <Project Path="Unity.AI.Navigation.Editor.csproj" />
+  <Project Path="Unity.AI.Navigation.csproj" />
+  <Project Path="Unity.AI.Navigation.Editor.ConversionSystem.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Unity.AI.Navigation.Updater.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="Unity.AI.Navigation.Player.csproj" />
+  <Project Path="Assembly-CSharp.Player.csproj" />
+</Solution>
